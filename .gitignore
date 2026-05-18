@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+
+# Dataset (downloaded at runtime; not committed)
+data/raw/
+data/processed/
+
+# Models & caches
+models/
+
+# Secrets
+.env
+*.key
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
